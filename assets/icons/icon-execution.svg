@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="white">
+  <!-- 6 chevron arrows in spinning pinwheel -->
+  <polygon points="88,35 100,35 75,65 63,60"/>
+  <polygon points="140,52 145,63 112,78 108,66"/>
+  <polygon points="150,110 148,122 115,112 118,100"/>
+  <polygon points="112,160 100,162 118,130 130,133"/>
+  <polygon points="58,148 53,137 85,120 90,132"/>
+  <polygon points="42,88 45,76 80,90 76,102"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="white">
+  <!-- Leadership pinwheel: 4 right triangles arranged in rotation -->
+  <polygon points="55,45 100,45 100,90"/>
+  <polygon points="110,45 110,100 155,45"/>
+  <polygon points="100,110 100,155 55,155"/>
+  <polygon points="90,100 45,155 90,155"/>
+</svg>
