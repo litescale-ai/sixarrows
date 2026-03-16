@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Square with rotated diamond inside creating 4 triangular sections -->
+  <rect x="40" y="40" width="120" height="120" fill="white"/>
+  <polygon points="100,50 150,100 100,150 50,100" fill="#121212"/>
+  <rect x="72" y="72" width="56" height="56" fill="white"/>
+</svg>

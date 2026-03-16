@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="white">
+  <!-- 4 rectangles forming a ring/circular frame -->
+  <rect x="75" y="40" width="50" height="40"/>
+  <rect x="120" y="75" width="40" height="50"/>
+  <rect x="75" y="120" width="50" height="40"/>
+  <rect x="40" y="75" width="40" height="50"/>
+</svg>

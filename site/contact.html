@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get in Touch — Six Arrows</title>
+  <meta name="description" content="Ready to sharpen your edge? Start a conversation with Six Arrows.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;1,400&family=Fragment+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="assets/icons/brandmark.svg" alt="Six Arrows" style="height:32px;width:auto;">
+        <span class="nav-brand-text">Six Arrows</span>
+      </a>
+      <div class="nav-links">
+        <a href="framework.html" class="nav-link">Framework</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="methodology.html" class="nav-link">Methodology</a>
+        <a href="journal.html" class="nav-link">Journal</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+        <a href="contact.html" class="btn btn-secondary btn-nav">Get in Touch</a>
+      </div>
+      <button class="nav-hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu">
+    <button class="mobile-menu-close" aria-label="Close">&times;</button>
+    <a href="framework.html" class="nav-link">Framework</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="methodology.html" class="nav-link">Methodology</a>
+    <a href="journal.html" class="nav-link">Journal</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+  </div>
+
+  <!-- Hero + Form -->
+  <section class="hero" style="min-height:85vh;">
+    <h1 class="display-lg reveal">Let's talk.</h1>
+    <p class="subtext text-secondary reveal stagger-1" style="margin-bottom:48px;">If you're a CEO ready to operate with more precision and less friction — or if you're simply curious whether the Six Arrows system fits your situation — reach out. No pitch deck. Just a conversation.</p>
+
+    <div class="contact-form reveal stagger-2">
+      <form>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="company">Company</label>
+          <input type="text" id="company" name="company" placeholder="Company name">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="What's on your mind?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+      </form>
+      <p class="form-fine-print">We respond within 48 hours. No spam. No mailing lists.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html"><img src="assets/icons/brandmark.svg" alt="Six Arrows" style="height:28px;width:auto;"></a>
+          <p>Six disciplines. One system.<br>Built from the arena, not the boardroom.</p>
+        </div>
+        <div class="footer-columns">
+          <div class="footer-col"><h4>Navigate</h4><a href="framework.html">Framework</a><a href="about.html">About</a><a href="methodology.html">Methodology</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></div>
+          <div class="footer-col"><h4>The Arrows</h4><a href="framework.html#leadership">Leadership</a><a href="framework.html#product">Product</a><a href="framework.html#strategy">Strategy</a><a href="framework.html#people">People</a><a href="framework.html#capital">Capital</a><a href="framework.html#execution">Execution</a></div>
+          <div class="footer-col"><h4>Connect</h4><a href="mailto:hello@sixarrows.ai">Email</a><a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+        </div>
+      </div>
+      <hr class="footer-divider">
+      <div class="footer-bottom">
+        <p>&copy; 2026 Six Arrows. All rights reserved.</p>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
